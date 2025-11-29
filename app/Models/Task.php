@@ -7,6 +7,8 @@ use Illuminate\Database\Eloquent\Model;
 
 class Task extends Model
 {
+
+    protected $fillable=['title','status'];
     use HasFactory;
     protected $guarded = [];
     public function user()
